@@ -8,7 +8,11 @@
     "drag_factor": 133,
     "heart_rate": {
       "average": 0,
-      "min": 0
+      "min": 0,
+      "zones": {
+        "settings": null,
+        "time": null
+      }
     },
     "id": 119296522,
     "metadata": {

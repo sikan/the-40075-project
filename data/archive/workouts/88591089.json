@@ -7,7 +7,11 @@
     "distance": 13428,
     "drag_factor": 134,
     "heart_rate": {
-      "average": 162
+      "average": 162,
+      "zones": {
+        "settings": null,
+        "time": null
+      }
     },
     "id": 88591089,
     "metadata": {

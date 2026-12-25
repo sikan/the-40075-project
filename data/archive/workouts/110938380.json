@@ -10,7 +10,11 @@
       "average": 169,
       "ending": 177,
       "max": 179,
-      "min": 91
+      "min": 91,
+      "zones": {
+        "settings": null,
+        "time": null
+      }
     },
     "id": 110938380,
     "metadata": {
