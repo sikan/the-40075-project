@@ -1,0 +1,220 @@
+{
+  "result": {
+    "calories_total": 755,
+    "comments": null,
+    "date": "2026-12-27 11:23:00",
+    "date_utc": "2026-12-27 03:23:00",
+    "distance": 12345,
+    "drag_factor": 141,
+    "heart_rate": {
+      "zones": {
+        "settings": null,
+        "time": null
+      }
+    },
+    "id": 124810755,
+    "metadata": {
+      "data": {
+        "client_version": "2.17.3(261127105",
+        "device": "iPhone19,7",
+        "device_os": "iOS",
+        "device_os_version": "27.3",
+        "firmware_version": "39.037",
+        "hr_type": null,
+        "other": "BLE PM Memory Data",
+        "pm_version": 5,
+        "serial_number": "430117945"
+      }
+    },
+    "privacy": "partners",
+    "ranked": false,
+    "real_time": {
+      "course_id": 1,
+      "fastest_lap": 2591,
+      "laps": [
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 22,
+          "time": 2591,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 22,
+          "time": 2671,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 22,
+          "time": 2671,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 22,
+          "time": 2722,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 22,
+          "time": 2660,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 23,
+          "time": 2648,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 22,
+          "time": 2622,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 24,
+          "time": 3438,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 22,
+          "time": 2648,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 21,
+          "time": 3656,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 23,
+          "time": 2619,
+          "type": "distance"
+        },
+        {
+          "distance": 1000,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 24,
+          "time": 2720,
+          "type": "distance"
+        },
+        {
+          "distance": 345,
+          "heart_rate": {
+            "ending": 0
+          },
+          "stroke_rate": 23,
+          "time": 885,
+          "type": "distance"
+        }
+      ],
+      "total_laps": 12
+    },
+    "source": "ErgData iOS",
+    "stroke_count": 1317,
+    "stroke_data": true,
+    "stroke_rate": 22,
+    "time": 34551,
+    "time_formatted": "57:35.1",
+    "timezone": "Asia/Shanghai",
+    "type": "rower",
+    "user_id": 1054035,
+    "verified": true,
+    "weight_class": "H",
+    "workout": {
+      "splits": [
+        {
+          "calories_total": 153,
+          "distance": 2500,
+          "heart_rate": {},
+          "stroke_rate": 22,
+          "time": 6593,
+          "type": "distance",
+          "wattminutes_total": 0
+        },
+        {
+          "calories_total": 151,
+          "distance": 2500,
+          "heart_rate": {},
+          "stroke_rate": 22,
+          "time": 6724,
+          "type": "distance",
+          "wattminutes_total": 0
+        },
+        {
+          "calories_total": 152,
+          "distance": 2500,
+          "heart_rate": {},
+          "stroke_rate": 23,
+          "time": 7074,
+          "type": "distance",
+          "wattminutes_total": 0
+        },
+        {
+          "calories_total": 155,
+          "distance": 2500,
+          "heart_rate": {},
+          "stroke_rate": 22,
+          "time": 7939,
+          "type": "distance",
+          "wattminutes_total": 0
+        },
+        {
+          "calories_total": 144,
+          "distance": 2345,
+          "heart_rate": {},
+          "stroke_rate": 24,
+          "time": 6220,
+          "type": "distance",
+          "wattminutes_total": 0
+        }
+      ],
+      "targets": {}
+    },
+    "workout_type": "FixedDistanceSplits"
+  },
+  "schema_version": 1,
+  "stroke_status": "available"
+}
